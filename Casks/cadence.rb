@@ -1,6 +1,6 @@
 cask "cadence" do
-  version "0.43.0"
-  sha256 "2475ffaebdf44c1c12fc4ab93b7d9dbf573cbe490a8a7868bb7331b9660d4b84"
+  version "0.44.0"
+  sha256 "e05618c0f7f27c74cb7aca07fa7cedf2ec7620ee83abe20492b3e8521b8c67d9"
 
   url "https://github.com/MaxPrehoda/cadence-landing/releases/download/v#{version}/Cadence_#{version}_aarch64.dmg"
   name "Cadence"
